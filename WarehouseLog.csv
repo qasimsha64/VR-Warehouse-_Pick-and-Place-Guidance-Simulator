@@ -1,0 +1,208 @@
+﻿timestamp_s,pos_x,pos_z,task_stage,is_carrying,task_completed,nearest_obstacle_m,safety_status,camera_view
+0.21,484.7,41,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+0.42,484.7,41,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+0.62,484.7,41,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+0.84,484.7,42,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+1.05,484.82,43.09,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+1.25,484.82,43.09,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+1.46,484.82,43.09,Go to Pick Zone,FALSE,FALSE,2.03,CAUTION / OBSTACLE AHEAD,Follow View
+1.68,484.82,43.09,Go to Pick Zone,FALSE,FALSE,2.03,CAUTION / OBSTACLE AHEAD,Follow View
+1.88,485.31,43.58,Go to Pick Zone,FALSE,FALSE,1.33,DANGER / TOO CLOSE,Follow View
+2.1,485.23,43.55,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+2.32,485.17,43.52,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+2.53,485.17,43.52,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+2.74,485.17,43.52,Go to Pick Zone,FALSE,FALSE,4,CLEAR,Follow View
+2.96,485.17,43.52,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+3.17,485.17,43.52,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+3.38,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+3.6,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+3.81,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+4.01,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+4.21,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+4.41,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+4.62,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+4.83,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+5.04,485.15,43.51,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+5.24,485.08,43.91,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+5.45,484.91,44.89,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+5.67,484.73,45.98,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+5.87,484.74,46.97,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+6.09,484.93,48.05,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+6.3,484.95,49.15,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+6.51,484.86,50.15,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+6.72,484.77,51.24,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Close Pick/Drop View
+6.93,484.68,52.24,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Close Pick/Drop View
+7.13,484.6,53.23,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Close Pick/Drop View
+7.33,484.52,54.23,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+7.55,484.42,55.33,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+7.75,484.34,56.32,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+7.95,484.11,57.29,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+8.16,483.55,58.24,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+8.38,483.11,59.13,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+8.59,482.83,60.19,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Follow View
+8.8,482.59,61.16,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+9,482.31,62.23,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+9.21,482.06,63.2,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+9.42,481.79,64.26,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+9.63,481.54,65.23,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+9.84,481.29,66.2,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+10.05,481.16,67.29,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+10.26,481.07,68.29,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+10.48,481.04,69.38,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+10.69,481.02,70.48,Carry to Drop Zone,TRUE,FALSE,3.31,CAUTION / OBSTACLE AHEAD,Top Arena View
+10.9,480.81,71.46,Carry to Drop Zone,TRUE,FALSE,2.29,CAUTION / OBSTACLE AHEAD,Top Arena View
+11.11,480.59,72.54,Carry to Drop Zone,TRUE,FALSE,1.19,DANGER / TOO CLOSE,Top Arena View
+11.31,480.42,73.32,Carry to Drop Zone,TRUE,FALSE,0.39,DANGER / TOO CLOSE,Top Arena View
+11.53,480.42,73.32,Carry to Drop Zone,TRUE,FALSE,0.39,DANGER / TOO CLOSE,Top Arena View
+11.74,480.42,73.32,Carry to Drop Zone,TRUE,FALSE,0.39,DANGER / TOO CLOSE,Top Arena View
+11.95,480.42,73.32,Carry to Drop Zone,TRUE,FALSE,0.42,DANGER / TOO CLOSE,Top Arena View
+12.16,480.2,73.65,Carry to Drop Zone,TRUE,FALSE,0.02,DANGER / TOO CLOSE,Top Arena View
+12.37,480.09,73.82,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+12.59,480.09,73.82,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+12.8,480.09,73.82,Carry to Drop Zone,TRUE,FALSE,4,CLEAR,Top Arena View
+13.01,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.6,CAUTION / OBSTACLE AHEAD,Top Arena View
+13.21,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.6,CAUTION / OBSTACLE AHEAD,Top Arena View
+13.42,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.5,CAUTION / OBSTACLE AHEAD,Top Arena View
+13.63,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.48,CAUTION / OBSTACLE AHEAD,Top Arena View
+13.84,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.48,CAUTION / OBSTACLE AHEAD,Top Arena View
+14.04,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.48,CAUTION / OBSTACLE AHEAD,Top Arena View
+14.26,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.48,CAUTION / OBSTACLE AHEAD,Top Arena View
+14.46,479.94,74.3,Carry to Drop Zone,TRUE,FALSE,3.48,CAUTION / OBSTACLE AHEAD,Top Arena View
+14.67,479.94,74.3,Go to Pick Zone,FALSE,FALSE,3.48,CAUTION / OBSTACLE AHEAD,Top Arena View
+14.88,479.94,74.3,Task Completed,FALSE,TRUE,0.45,DANGER / TOO CLOSE,Top Arena View
+15.11,479.94,74.3,Task Completed,FALSE,TRUE,0.43,DANGER / TOO CLOSE,Top Arena View
+15.32,480.03,73.6,Task Completed,FALSE,TRUE,0.06,DANGER / TOO CLOSE,Top Arena View
+15.53,480.09,73.11,Task Completed,FALSE,TRUE,0.56,DANGER / TOO CLOSE,Top Arena View
+15.74,480.09,73.11,Task Completed,FALSE,TRUE,0.56,DANGER / TOO CLOSE,Top Arena View
+15.94,480.09,73.11,Task Completed,FALSE,TRUE,0.56,DANGER / TOO CLOSE,Top Arena View
+16.15,480.18,72.41,Task Completed,FALSE,TRUE,1.26,DANGER / TOO CLOSE,Top Arena View
+16.37,480.18,72.41,Task Completed,FALSE,TRUE,1.37,DANGER / TOO CLOSE,Top Arena View
+16.57,480.18,72.41,Task Completed,FALSE,TRUE,1.37,DANGER / TOO CLOSE,Top Arena View
+16.78,480.18,72.41,Task Completed,FALSE,TRUE,1.48,DANGER / TOO CLOSE,Top Arena View
+17,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+17.2,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+17.41,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+17.62,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+17.83,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+18.03,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+18.24,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+18.45,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+18.66,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+18.86,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+19.06,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+19.27,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+19.48,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+19.7,480.18,72.41,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+19.91,480.24,72.22,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+20.13,480.44,71.55,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+20.34,480.61,70.98,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+20.54,480.91,69.92,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+20.75,480.99,68.92,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+20.97,481.08,67.83,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+21.18,481.18,66.73,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+21.38,481.32,65.74,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+21.6,481.61,64.79,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+21.8,482.09,63.91,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+22.01,482.69,62.99,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+22.22,483.25,62.16,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+22.43,483.85,61.24,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+22.65,484.2,60.2,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+22.86,484.49,59.24,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+23.07,484.76,58.18,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+23.29,484.94,57.09,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+23.5,485.11,56.11,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+23.71,485.11,55.01,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+23.92,485.02,54.02,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+24.12,484.94,53.02,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+24.33,484.79,51.93,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+24.55,484.61,50.84,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+24.76,484.43,49.76,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+24.97,484.47,48.76,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+25.17,484.56,47.77,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+25.38,484.57,47.07,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+25.59,484.57,47.07,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+25.79,484.57,47.07,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+26,484.57,47.07,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+26.21,484.57,47.07,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+26.43,484.51,47.14,Task Completed,FALSE,TRUE,3.9,CAUTION / OBSTACLE AHEAD,Top Arena View
+26.64,483.92,47.95,Task Completed,FALSE,TRUE,2.78,CAUTION / OBSTACLE AHEAD,Top Arena View
+26.85,483.62,48.35,Task Completed,FALSE,TRUE,2.28,CAUTION / OBSTACLE AHEAD,Top Arena View
+27.06,483.56,48.43,Task Completed,FALSE,TRUE,2.18,CAUTION / OBSTACLE AHEAD,Top Arena View
+27.27,483.03,49.16,Task Completed,FALSE,TRUE,1.28,DANGER / TOO CLOSE,Top Arena View
+27.47,483.03,49.16,Task Completed,FALSE,TRUE,1.28,DANGER / TOO CLOSE,Top Arena View
+27.68,482.8,49.44,Task Completed,FALSE,TRUE,0.91,DANGER / TOO CLOSE,Top Arena View
+27.89,482.63,49.51,Task Completed,FALSE,TRUE,0.72,DANGER / TOO CLOSE,Top Arena View
+28.09,482.63,49.51,Task Completed,FALSE,TRUE,0.72,DANGER / TOO CLOSE,Top Arena View
+28.3,482.63,49.51,Task Completed,FALSE,TRUE,0.72,DANGER / TOO CLOSE,Top Arena View
+28.51,482.46,49.65,Task Completed,FALSE,TRUE,0.55,DANGER / TOO CLOSE,Top Arena View
+28.71,482.46,49.65,Task Completed,FALSE,TRUE,0.55,DANGER / TOO CLOSE,Top Arena View
+28.92,482.46,49.65,Task Completed,FALSE,TRUE,0.55,DANGER / TOO CLOSE,Top Arena View
+29.13,482.47,49.05,Task Completed,FALSE,TRUE,1.15,DANGER / TOO CLOSE,Top Arena View
+29.35,482.47,47.95,Task Completed,FALSE,TRUE,2.25,CAUTION / OBSTACLE AHEAD,Top Arena View
+29.55,482.48,46.95,Task Completed,FALSE,TRUE,3.25,CAUTION / OBSTACLE AHEAD,Top Arena View
+29.77,482.48,45.85,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+29.99,482.49,44.75,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+30.21,482.49,44.15,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+30.41,482.49,44.15,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+30.63,482.49,44.15,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+30.85,482.44,44.06,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+31.06,481.89,43.23,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+31.26,481.56,42.72,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+31.47,481.56,42.72,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+31.68,481.56,42.72,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+31.88,481.56,42.72,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+32.08,481.56,42.72,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+32.29,481.56,42.72,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+32.51,481.6,41.93,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+32.72,481.64,41.03,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+32.92,481.64,41.03,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+33.13,481.76,41.18,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+33.34,482.56,41.77,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+33.55,483.63,42,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+33.77,484.32,42.1,Task Completed,FALSE,TRUE,2.77,CAUTION / OBSTACLE AHEAD,Top Arena View
+33.98,484.32,42.1,Task Completed,FALSE,TRUE,3.23,CAUTION / OBSTACLE AHEAD,Top Arena View
+34.19,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+34.4,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+34.61,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+34.83,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+35.04,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+35.25,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+35.45,484.32,42.1,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+35.66,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+35.86,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+36.07,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+36.27,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+36.49,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Top Arena View
+36.69,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+36.89,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Close Pick/Drop View
+37.1,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+37.31,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+37.52,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+37.72,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+37.93,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+38.14,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+38.35,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+38.56,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+38.77,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+38.98,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+39.18,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+39.39,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+39.6,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+39.8,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+40.01,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+40.22,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+40.42,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+40.63,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+40.84,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+41.06,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+41.28,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+41.49,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+41.7,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+41.91,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+42.11,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+42.32,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+42.53,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+42.74,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+42.94,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+43.15,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
+43.37,484.37,42.5,Task Completed,FALSE,TRUE,4,CLEAR,Follow View
